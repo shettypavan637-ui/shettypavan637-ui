@@ -334,12 +334,12 @@ I'm actively interested in opportunities related to:
 
 ### GitHub
 
-🔗 [github.com/pavanshettyyg-pixel](https://github.com/shettypavan637-ui)
+🔗 [github.com/shettypavan637-ui](https://github.com/shettypavan637-ui)
 
 
 ### Email
 
-📧 [pavanshettyy.g@gmail.com](mailto:shettypavan637@gmail.com)
+📧 [shettypavan637@gmail.com](mailto:shettypavan637@gmail.com)
 
 ---
 
